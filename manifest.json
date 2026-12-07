@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Bookmarks sync (ferbar.net)",
+  "version": "1.1.0",
+  "description": "Synchronizuje odkazy z bookmarks.ferbar.net do složek na liště oblíbených podle profilu prohlížeče.",
+  "permissions": ["bookmarks", "alarms", "storage"],
+  "host_permissions": ["https://*.ferbar.net/*"],
+  "background": { "service_worker": "background.js" },
+  "options_ui": { "page": "options.html", "open_in_tab": true },
+  "action": { "default_title": "Bookmarks sync – nastavení" }
+}

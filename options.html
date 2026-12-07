@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<title>Bookmarks sync – nastavení</title>
+<style>
+  body { font: 14px system-ui, sans-serif; max-width: 620px; margin: 2rem auto; padding: 0 1rem; }
+  label { display: block; margin-top: 1rem; font-weight: 600; }
+  input, select { width: 100%; box-sizing: border-box; font: inherit; padding: .4rem; }
+  small { color: #666; }
+  button { margin-top: 1.2rem; padding: .5rem 1.2rem; font: inherit; }
+  #status { margin-left: 1rem; color: #2a7; }
+  #err { color: #c0392b; }
+</style>
+</head>
+<body>
+<h1>Bookmarks sync</h1>
+<p><small>Přihlášení: stačí být v tomto prohlížeči přihlášený na <a href="https://bookmarks.ferbar.net/" target="_blank">bookmarks.ferbar.net</a>. Odkazy se spravují tam.</small></p>
+
+<label for="endpoint">URL API</label>
+<input id="endpoint" placeholder="https://bookmarks.ferbar.net/api.php?action=tree">
+
+<label for="profile">Profil tohoto prohlížeče</label>
+<select id="profile"></select>
+<small id="profHint">Načítám profily…</small>
+
+<label for="interval">Interval synchronizace (minuty)</label>
+<input id="interval" type="number" min="1">
+
+<button id="save">Uložit a synchronizovat</button>
+<button id="syncNow">Synchronizovat teď</button><span id="status"></span>
+<p><small id="last"></small></p>
+<p id="err"></p>
+<p id="loginBox" hidden><a id="login" href="https://bookmarks.ferbar.net/" target="_blank">Přihlásit se na ferbar.net</a> a pak klikni na „Synchronizovat teď“.</p>
+<script src="options.js"></script>
+</body>
+</html>
